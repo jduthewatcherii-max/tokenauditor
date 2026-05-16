@@ -100,7 +100,8 @@
     />
     <link rel="stylesheet" href="./styles.css" />
   </head>
-  <body>
+  <body id="top">
+    <a class="skip-link" href="#main">Skip to main content</a>
     <header class="site-header">
       <a class="brand" href="#top" aria-label="TokenAuditor.ai home">
         <span class="brand-mark">TA</span>
@@ -116,7 +117,7 @@
       </nav>
     </header>
 
-    <main id="top">
+    <main id="main">
       <section class="hero-section" aria-labelledby="hero-title">
         <img
           class="hero-image"
@@ -142,41 +143,41 @@
             </p>
           </div>
 
-          <article class="review-panel" aria-label="Verified Gateway Review">
+          <article class="review-panel" aria-label="Evidence bundle preview">
             <div class="review-header">
               <div>
-                <p class="eyebrow">Verified Gateway Review</p>
-                <h2 class="panel-title">Supplier support route</h2>
+                <p class="eyebrow">Evidence bundle preview</p>
+                <h2 class="panel-title">Evidence, not verdict.</h2>
               </div>
-              <span class="status-badge high">Probe</span>
+              <span class="status-badge sample">Sample</span>
             </div>
 
             <dl class="review-grid">
               <div>
-                <dt>Claimed route</dt>
-                <dd>LiteLLM support triage / GPT-4 class</dd>
+                <dt>Audit mode</dt>
+                <dd>route_integrity_audit</dd>
               </div>
               <div>
-                <dt>Observed signals</dt>
-                <dd>Latency drift, premium claim, fallback not disclosed</dd>
+                <dt>Evidence tier</dt>
+                <dd>T0 metadata + T1 paired eval</dd>
               </div>
               <div>
-                <dt>Risk state</dt>
-                <dd>Probe</dd>
+                <dt>Scope</dt>
+                <dd>Gateway route, fallback, model identity</dd>
               </div>
               <div>
-                <dt>Disclosure state</dt>
-                <dd>Incomplete</dd>
+                <dt>Current state</dt>
+                <dd>Sample; not a public accusation</dd>
               </div>
               <div>
                 <dt>Next action</dt>
-                <dd>Generate scoped probe plan before rollout</dd>
+                <dd>Collect a bounded baseline window</dd>
               </div>
             </dl>
 
             <p class="review-summary">
-              Claims are not failed by tone. They are reviewed against route,
-              disclosure, drift, and reproducibility.
+              No raw prompts. No secret values. Every memo carries scope,
+              limits, and supplier response status.
             </p>
           </article>
         </div>
