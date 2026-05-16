@@ -1,0 +1,62 @@
+{
+  "name": "tokenauditor",
+  "version": "0.1.7",
+  "description": "Local-first MCP router integrity auditor for AI agent workflows.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://tokenauditor.ai",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jduthewatcherii-max/tokenauditor.git",
+    "directory": "mcp"
+  },
+  "bugs": {
+    "url": "https://github.com/jduthewatcherii-max/tokenauditor/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai-security",
+    "llm-router",
+    "gateway-audit",
+    "agent-security",
+    "tokenauditor"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "README.md",
+    "RELEASE_NOTES.md",
+    "docs/",
+    "dist/src/",
+    "src/",
+    "test/",
+    "tsconfig.json"
+  ],
+  "bin": {
+    "tokenauditor": "dist/src/server.js",
+    "tokenauditor-mcp": "dist/src/server.js",
+    "tokenauditor-roadside": "dist/src/roadside.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "demo": "npm run build && node dist/src/demo.js",
+    "pack:dry": "npm pack --dry-run",
+    "prepack": "npm run build",
+    "smoke": "npm run build && node scripts/smoke-mcp.js",
+    "start": "node dist/src/server.js",
+    "test": "npm run build && node --test \"dist/test/**/*.test.js\""
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.29.0",
+    "zod": "4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

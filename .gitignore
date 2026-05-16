@@ -1,0 +1,7 @@
+node_modules/
+mcp/dist/
+mcp/demo-output/
+test-results/
+playwright-report/
+.vercel
+.tokenauditor/

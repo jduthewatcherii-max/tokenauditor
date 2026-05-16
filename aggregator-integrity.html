@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="index,follow,max-image-preview:large" />
+    <meta
+      name="description"
+      content="TokenAuditor's Aggregator Integrity Playbook turns AI API gateway, route, fallback, model identity, and degradation claims into local, supplier-fair evidence memos."
+    />
+    <title>Aggregator Integrity Playbook | TokenAuditor.ai</title>
+    <link rel="canonical" href="https://www.tokenauditor.ai/aggregator-integrity.html" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="TokenAuditor.ai" />
+    <meta property="og:title" content="Aggregator Integrity Playbook | TokenAuditor.ai" />
+    <meta
+      property="og:description"
+      content="A public, evidence-first method for reviewing API aggregator model substitution, identity drift, degradation windows, fallback disclosure, and route-mediated tool-call risk."
+    />
+    <meta property="og:url" content="https://www.tokenauditor.ai/aggregator-integrity.html" />
+    <meta
+      property="og:image"
+      content="https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&fm=jpg&q=80&w=2200"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Aggregator Integrity Playbook | TokenAuditor.ai" />
+    <meta
+      name="twitter:description"
+      content="Roadside audit is not route audit. TokenAuditor turns AI gateway claims into Watch, Sample, or Probe evidence memos."
+    />
+    <meta
+      name="twitter:image"
+      content="https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&fm=jpg&q=80&w=2200"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "name": "TokenAuditor.ai",
+            "url": "https://www.tokenauditor.ai/",
+            "sameAs": [
+              "https://github.com/jduthewatcherii-max/tokenauditor",
+              "https://www.npmjs.com/package/tokenauditor"
+            ]
+          },
+          {
+            "@type": "TechArticle",
+            "headline": "Aggregator Integrity Playbook",
+            "url": "https://www.tokenauditor.ai/aggregator-integrity.html",
+            "description": "Evidence-first route integrity playbook for AI API aggregators, gateways, fallback disclosure, model identity drift, and degradation windows.",
+            "about": [
+              "AI gateway integrity",
+              "model substitution",
+              "model degradation",
+              "route audit"
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Does TokenAuditor accuse suppliers?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. TokenAuditor is a local evidence layer for AI infrastructure claims. It produces evidence memos with scope, confidence, limitations, and supplier-fair language."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Is roadside audit the same as route audit?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. Roadside audit screens a local operation before it runs. Route audit evaluates a model route across evidence windows and can review claimed model, observed model, fallback, baseline drift, quality, latency, and tool-schema behavior."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Newsreader:opsz,wght@6..72,500;6..72,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="TokenAuditor.ai home">
+        <span class="brand-mark">TA</span>
+        <span>TokenAuditor.ai</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="./#gateway">Gateway</a>
+        <a href="./#evidence">Evidence</a>
+        <a href="./aggregator-integrity.html">Playbook</a>
+        <a href="./#protocol">Protocol</a>
+        <a href="./#install">Install</a>
+        <a href="./WHITEPAPER.md">Whitepaper</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="playbook-hero" aria-labelledby="playbook-title">
+        <div class="playbook-hero-copy">
+          <p class="eyebrow">Aggregator Integrity Playbook</p>
+          <h1 id="playbook-title">Roadside audit is not route audit.</h1>
+          <p class="lead">
+            TokenAuditor turns AI API aggregator, gateway, fallback, model
+            identity, and degradation claims into redacted, repeatable evidence
+            memos.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="./docs/aggregator-integrity-playbook.md">Read the markdown playbook</a>
+            <a class="button secondary" href="./#install">Install the MCP</a>
+          </div>
+          <p class="hero-note">
+            Transparent to users. Fair to suppliers. We only stand with evidence.
+          </p>
+        </div>
+
+        <aside class="playbook-summary" aria-label="Playbook summary">
+          <p class="eyebrow">Default outcome</p>
+          <h2>Watch / Sample / Probe</h2>
+          <dl class="specimen-list">
+            <div>
+              <dt>Audit mode</dt>
+              <dd>roadside_check or route_integrity_audit</dd>
+            </div>
+            <div>
+              <dt>Evidence tier</dt>
+              <dd>T0 metadata through T4 attestation</dd>
+            </div>
+            <div>
+              <dt>Language boundary</dt>
+              <dd>Evidence memo, not supplier accusation</dd>
+            </div>
+          </dl>
+        </aside>
+      </section>
+
+      <section class="playbook-section" aria-labelledby="core-idea-title">
+        <div class="section-heading">
+          <p class="eyebrow">Core Idea</p>
+          <h2 id="core-idea-title">A local evidence layer for infrastructure claims.</h2>
+          <p>
+            TokenAuditor is not a fraud detector or public blacklist. It helps
+            operators convert unverifiable route claims into bounded evidence
+            that users and suppliers can inspect.
+          </p>
+        </div>
+
+        <div class="principle-grid">
+          <article>
+            <h3>Local-first</h3>
+            <p>Raw evidence stays on the user's machine unless sharing is explicit.</p>
+          </article>
+          <article>
+            <h3>Secret-blind</h3>
+            <p>No API keys, raw private prompts, raw responses, or full production logs.</p>
+          </article>
+          <article>
+            <h3>Metadata-first</h3>
+            <p>Start with route, model, fallback, latency, usage, retry, fingerprint, and schema signals.</p>
+          </article>
+          <article>
+            <h3>Evidence before accusation</h3>
+            <p>Findings carry scope, sample size, time window, limitations, and confidence.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="playbook-section" aria-labelledby="audit-mode-title">
+        <div class="section-heading">
+          <p class="eyebrow">Audit Boundary</p>
+          <h2 id="audit-mode-title">Two audit modes, two different outputs.</h2>
+        </div>
+
+        <div class="mode-grid">
+          <article>
+            <span>roadside_check</span>
+            <h3>Roadside audit</h3>
+            <p>
+              Screens a local operation before it runs: a tool call, shell
+              command, package install, outbound copy, credential-adjacent
+              action, or route-mediated agent action.
+            </p>
+            <dl class="memo-metrics static-metrics">
+              <div>
+                <dt>Output</dt>
+                <dd>allow / warn / require_approval / block</dd>
+              </div>
+              <div>
+                <dt>Limit</dt>
+                <dd>May trigger route audit; cannot prove route integrity.</dd>
+              </div>
+            </dl>
+          </article>
+
+          <article>
+            <span>route_integrity_audit</span>
+            <h3>Route audit</h3>
+            <p>
+              Evaluates a model route over evidence windows: claimed model,
+              observed model, fallback disclosure, baseline drift, quality,
+              latency, token profile, and tool schema behavior.
+            </p>
+            <dl class="memo-metrics static-metrics">
+              <div>
+                <dt>Output</dt>
+                <dd>Watch / Sample / Probe</dd>
+              </div>
+              <div>
+                <dt>Limit</dt>
+                <dd>Still an evidence memo, not a public misconduct verdict.</dd>
+              </div>
+            </dl>
+          </article>
+        </div>
+      </section>
+
+      <section class="playbook-section" aria-labelledby="tiers-title">
+        <div class="section-heading">
+          <p class="eyebrow">Evidence Tiers</p>
+          <h2 id="tiers-title">Start with metadata. Escalate only when evidence warrants it.</h2>
+        </div>
+
+        <div class="tier-list">
+          <article>
+            <span>T0</span>
+            <h3>Metadata</h3>
+            <p>Route, claimed model, returned model, fallback, latency, usage, retry, request id, fingerprint.</p>
+          </article>
+          <article>
+            <span>T1</span>
+            <h3>Paired eval</h3>
+            <p>Direct provider versus aggregator route on the same task set, rubric, and time window.</p>
+          </article>
+          <article>
+            <span>T2</span>
+            <h3>Behavioral fingerprint</h3>
+            <p>Response shape, tool schema behavior, output distribution, and deterministic prompt signatures.</p>
+          </article>
+          <article>
+            <span>T3</span>
+            <h3>Formal audit</h3>
+            <p>Benchmark, logprob, rank-based, or black-box equality tests for serious probes.</p>
+          </article>
+          <article>
+            <span>T4</span>
+            <h3>Attestation</h3>
+            <p>TEE, provider-supplied verifiable proof, or partner attestation as a longer-term path.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="playbook-section" aria-labelledby="memo-title">
+        <div class="section-heading">
+          <p class="eyebrow">Evidence Memo</p>
+          <h2 id="memo-title">The final artifact is reviewable, not theatrical.</h2>
+          <p>
+            A useful memo separates known facts, observed signals, missing
+            evidence, supplier fairness notes, and the next bounded action.
+          </p>
+        </div>
+
+        <article class="memo-template">
+          <pre><code>Conclusion: Watch / Sample / Probe
+
+Audit Mode: roadside_check / route_integrity_audit
+Evidence Tier: T0 / T1 / T2 / T3 / T4
+Identity State: Consistent / Needs Sample / Likely Substitution Signal
+Degradation State: Stable / Possible Degradation / Material Degradation
+Policy Decision: allow / warn / require_approval / block / n/a
+Confidence: low / medium / high
+
+Known Facts
+- Route:
+- Claimed model:
+- Baseline:
+- Current window:
+- Sample size:
+
+Supplier Fairness Note
+-
+
+Recommended Next Actions
+-</code></pre>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <p class="eyebrow">TokenAuditor.ai</p>
+        <h2>Evidence first, claims second.</h2>
+      </div>
+      <div class="footer-actions">
+        <a class="button secondary" href="./WHITEPAPER.md">Read the whitepaper</a>
+        <a class="button primary" href="./docs/aggregator-integrity-playbook.md">Read the playbook</a>
+      </div>
+    </footer>
+  </body>
+</html>

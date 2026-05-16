@@ -1,0 +1,48 @@
+# TokenAuditor.ai
+
+TokenAuditor.ai is an MCP-first evidence layer for AI infrastructure.
+
+Canonical site: https://www.tokenauditor.ai/
+Home page: https://www.tokenauditor.ai/
+Aggregator Integrity Playbook: https://www.tokenauditor.ai/aggregator-integrity.html
+Markdown playbook: https://www.tokenauditor.ai/docs/aggregator-integrity-playbook.md
+Whitepaper: https://www.tokenauditor.ai/WHITEPAPER.md
+MCP specification: https://www.tokenauditor.ai/MCP_SPEC.md
+Sitemap: https://www.tokenauditor.ai/sitemap.xml
+
+Scope:
+- AI gateway, router, and aggregator integrity
+- Model-route claims
+- Fallback disclosure
+- Tool-call boundary integrity
+- Local evidence memos and redacted audit workflows
+- Roadside audit versus route integrity audit boundaries
+- Watch / Sample / Probe risk states for model identity and degradation concerns
+
+What this site does today:
+- Explains the TokenAuditor thesis
+- Describes the Verified Gateway product wedge
+- Documents the Fair Audit Protocol
+- Publishes the Aggregator Integrity Playbook for API aggregator route reviews
+- Links to the public MCP package and local setup path
+
+What TokenAuditor does not do:
+- It does not proxy production traffic by default
+- It does not upload raw prompts or secrets
+- It does not certify a supplier from a single anomaly
+- It does not promise that the cheapest or fastest route is the safest route
+
+Current MCP direction:
+- Local route discovery
+- Redacted trace review
+- Model identity comparison
+- Degradation-window checks
+- Policy gating for risky tool calls
+- Local evidence capture and reporting
+
+Aggregator Integrity Playbook summary:
+- TokenAuditor is a local evidence layer, not a supplier accusation tool
+- Roadside audit screens local operations and returns allow, warn, require_approval, or block
+- Route audit reviews claimed model, observed model, fallback disclosure, baseline drift, quality, latency, token profile, tool schema behavior, and cost-per-success
+- Default MVP evidence uses T0 metadata plus T1 paired evals
+- T2 behavioral fingerprint and T3 formal audit are probe-stage methods, not public ranking shortcuts

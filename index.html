@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="index,follow,max-image-preview:large" />
+    <meta
+      name="description"
+      content="TokenAuditor.ai is an MCP auditor for AI gateway integrity. Audit model-route claims, fallback disclosure, tool-call boundaries, and local evidence before production trusts them."
+    />
+    <title>TokenAuditor.ai | MCP Auditor for AI Gateway Integrity</title>
+    <link rel="canonical" href="https://www.tokenauditor.ai/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="TokenAuditor.ai" />
+    <meta property="og:title" content="TokenAuditor.ai | MCP Auditor for AI Gateway Integrity" />
+    <meta
+      property="og:description"
+      content="Audit AI gateway, model-route, fallback, and tool-call integrity with local, reproducible evidence."
+    />
+    <meta property="og:url" content="https://www.tokenauditor.ai/" />
+    <meta
+      property="og:image"
+      content="https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&fm=jpg&q=80&w=2200"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="TokenAuditor.ai | MCP Auditor for AI Gateway Integrity" />
+    <meta
+      name="twitter:description"
+      content="Audit AI gateway, model-route, fallback, and tool-call integrity with local, reproducible evidence."
+    />
+    <meta
+      name="twitter:image"
+      content="https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&fm=jpg&q=80&w=2200"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "name": "TokenAuditor.ai",
+            "url": "https://www.tokenauditor.ai/",
+            "description": "Independent evidence layer for AI infrastructure focused on gateway and router integrity.",
+            "sameAs": [
+              "https://github.com/jduthewatcherii-max/tokenauditor",
+              "https://www.npmjs.com/package/tokenauditor"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "name": "TokenAuditor.ai",
+            "url": "https://www.tokenauditor.ai/",
+            "description": "MCP auditor for AI gateway integrity, model-route claims, fallback disclosure, and local evidence."
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What is TokenAuditor.ai?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "TokenAuditor.ai is an MCP-first evidence layer for AI infrastructure. It helps developers, buyers, and suppliers audit gateway integrity, model-route claims, fallback disclosure, and tool-call boundaries with local, reproducible evidence."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What does TokenAuditor MCP audit today?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Today the MCP focuses on route discovery, redacted trace review, model identity comparison, degradation-window checks, policy gating, and local evidence memos for AI gateways, routers, and aggregators."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Does TokenAuditor collect prompts or secrets?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. TokenAuditor is designed to be local-first and secret-blind by default. It does not require API key values, does not upload raw prompts, and does not run active probes without explicit approval."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What is the Aggregator Integrity Playbook?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "The Aggregator Integrity Playbook is TokenAuditor's public method for turning API aggregator model substitution, identity drift, degradation, fallback, and route-mediated tool-call concerns into supplier-fair Watch, Sample, or Probe evidence memos."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Newsreader:opsz,wght@6..72,500;6..72,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="TokenAuditor.ai home">
+        <span class="brand-mark">TA</span>
+        <span>TokenAuditor.ai</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#gateway">Gateway</a>
+        <a href="#evidence">Evidence</a>
+        <a href="./aggregator-integrity.html">Playbook</a>
+        <a href="#protocol">Protocol</a>
+        <a href="#install">Install</a>
+        <a href="./WHITEPAPER.md">Whitepaper</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero-section" aria-labelledby="hero-title">
+        <img
+          class="hero-image"
+          src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&fm=jpg&q=80&w=2200"
+          alt="Operational analysts reviewing live systems and documents"
+        />
+        <div class="hero-veil"></div>
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Independent evidence layer for AI infrastructure</p>
+            <h1 id="hero-title">Audit AI routes before production trusts them.</h1>
+            <p class="lead">
+              TokenAuditor turns gateway, model-route, and fallback claims into
+              local, reproducible evidence.
+            </p>
+            <div class="hero-actions">
+              <a class="button primary" href="./WHITEPAPER.md">Read the whitepaper</a>
+              <a class="button secondary" href="./aggregator-integrity.html">Read the playbook</a>
+              <a class="button secondary" href="#evidence">See a sample evidence memo</a>
+            </div>
+            <p class="hero-note">
+              Transparent to users. Fair to suppliers. We only stand with evidence.
+            </p>
+          </div>
+
+          <article class="review-panel" aria-label="Verified Gateway Review">
+            <div class="review-header">
+              <div>
+                <p class="eyebrow">Verified Gateway Review</p>
+                <h2 class="panel-title">Supplier support route</h2>
+              </div>
+              <span class="status-badge high">Probe</span>
+            </div>
+
+            <dl class="review-grid">
+              <div>
+                <dt>Claimed route</dt>
+                <dd>LiteLLM support triage / GPT-4 class</dd>
+              </div>
+              <div>
+                <dt>Observed signals</dt>
+                <dd>Latency drift, premium claim, fallback not disclosed</dd>
+              </div>
+              <div>
+                <dt>Risk state</dt>
+                <dd>Probe</dd>
+              </div>
+              <div>
+                <dt>Disclosure state</dt>
+                <dd>Incomplete</dd>
+              </div>
+              <div>
+                <dt>Next action</dt>
+                <dd>Generate scoped probe plan before rollout</dd>
+              </div>
+            </dl>
+
+            <p class="review-summary">
+              Claims are not failed by tone. They are reviewed against route,
+              disclosure, drift, and reproducibility.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="pillar-section" aria-label="Core trust pillars">
+        <article>
+          <h2>Transparent to users</h2>
+          <p>Every audit states what was sampled, what was redacted, and what stayed local.</p>
+        </article>
+        <article>
+          <h2>Fair to suppliers</h2>
+          <p>Public findings carry scope, confidence, limits, and room for supplier response.</p>
+        </article>
+        <article>
+          <h2>Local-first evidence</h2>
+          <p>Route inspection begins beside the workflow, before secrets or raw prompts leave the machine.</p>
+        </article>
+      </section>
+
+      <section class="proof-section" id="gateway" aria-labelledby="gateway-title">
+        <div class="section-heading">
+          <p class="eyebrow">Verified Gateway</p>
+          <h2 id="gateway-title">What a gateway claim has to survive.</h2>
+          <p>
+            Before benchmark claims, rankings, or price promises, the route itself
+            has to hold under review.
+          </p>
+        </div>
+
+        <div class="proof-grid">
+          <article>
+            <span>01</span>
+            <h3>Model identity consistency</h3>
+            <p>Does the route behave like the model the supplier claims to be serving?</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Fallback disclosure</h3>
+            <p>Do buyers know when premium claims are backed by silent downgrade logic?</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Tool-call boundary integrity</h3>
+            <p>Can a route preserve agent instructions without injecting or reshaping tool behavior?</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="evidence-section" id="evidence" aria-labelledby="evidence-title">
+        <div class="section-heading">
+          <p class="eyebrow">Evidence Bundle</p>
+          <h2 id="evidence-title">A claim becomes useful when the evidence is portable.</h2>
+          <p>
+            TokenAuditor produces a memo that buyers, operators, and suppliers can
+            inspect without pretending one anomaly proves everything.
+          </p>
+        </div>
+
+        <div class="evidence-grid">
+          <article class="specimen-card">
+            <div class="specimen-header">
+              <p class="eyebrow">Sample evidence memo</p>
+              <span>local draft</span>
+            </div>
+            <dl class="specimen-list">
+              <div>
+                <dt>Scope</dt>
+                <dd>Support-triage route review for a shared-key gateway</dd>
+              </div>
+              <div>
+                <dt>Claim</dt>
+                <dd>Supplier states GPT-4-class service with premium handling</dd>
+              </div>
+              <div>
+                <dt>Signals</dt>
+                <dd>Fallback omission, latency drift, route alias mismatch</dd>
+              </div>
+              <div>
+                <dt>Sampling</dt>
+                <dd>1% baseline, probe recommended after disclosure gap</dd>
+              </div>
+              <div>
+                <dt>Decision</dt>
+                <dd>Probe before broad production trust</dd>
+              </div>
+              <div>
+                <dt>Confidence</dt>
+                <dd>Moderate, pending baseline comparison window</dd>
+              </div>
+              <div>
+                <dt>Limitations</dt>
+                <dd>No raw prompt collection, no active probe executed yet</dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="evidence-note-card">
+            <div class="specimen-header">
+              <p class="eyebrow">Review posture</p>
+              <span>current phase</span>
+            </div>
+            <h3>Evidence first. Product surface second.</h3>
+            <p>
+              At this stage, TokenAuditor should read like a serious review
+              standard, not a claim playground. The evidence path matters more
+              than interactive flourish.
+            </p>
+            <dl class="memo-metrics static-metrics">
+              <div>
+                <dt>Disclosure state</dt>
+                <dd>Supplier-facing review before public accusation</dd>
+              </div>
+              <div>
+                <dt>Recommended next action</dt>
+                <dd>Expand evidence collection and repeatability before broader workflow demos.</dd>
+              </div>
+            </dl>
+            <ul class="memo-list">
+              <li>Keep the homepage focused on trust boundaries, evidence standards, and audit posture.</li>
+              <li>Use the Aggregator Integrity Playbook for model substitution, identity drift, degradation, and fallback review.</li>
+              <li>Move interactive claim testing to a later product page once the public thesis is more established.</li>
+              <li>Let the sample memo carry the narrative instead of asking visitors to role-play the workflow.</li>
+            </ul>
+            <a class="text-link" href="./aggregator-integrity.html">Open the public playbook</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="protocol-section" id="protocol" aria-labelledby="protocol-title">
+        <div class="section-heading">
+          <p class="eyebrow">Fair Audit Protocol</p>
+          <h2 id="protocol-title">Audit rules that protect both sides of the trust boundary.</h2>
+          <p>
+            TokenAuditor does not ask buyers to trust a black box in order to
+            measure another black box.
+          </p>
+        </div>
+
+        <article class="protocol-sheet">
+          <div class="protocol-stats">
+            <div>
+              <strong>100%</strong>
+              <span>metadata visibility</span>
+            </div>
+            <div>
+              <strong>1%</strong>
+              <span>baseline sample</span>
+            </div>
+            <div>
+              <strong>5%</strong>
+              <span>deep-audit ceiling</span>
+            </div>
+            <div>
+              <strong>0%</strong>
+              <span>secret collection</span>
+            </div>
+            <div>
+              <strong>Consent</strong>
+              <span>before active probes</span>
+            </div>
+          </div>
+
+          <div class="protocol-rules">
+            <article>
+              <h3>Users see the audit boundary.</h3>
+              <p>Route, model, token, retry, latency, and schema signals are visible before any content-level review.</p>
+            </article>
+            <article>
+              <h3>Suppliers see the basis of judgment.</h3>
+              <p>Scope, sample size, confidence, limitations, and response status stay attached to public-facing conclusions.</p>
+            </article>
+            <article>
+              <h3>Public claims wait for reproducible evidence.</h3>
+              <p>No definitive fraud label from one anomaly, no paid path to a passing result, no hidden commercial influence in scores.</p>
+            </article>
+          </div>
+        </article>
+      </section>
+
+      <section class="faq-section" aria-labelledby="faq-title">
+        <div class="section-heading">
+          <p class="eyebrow">Search and AI Retrieval</p>
+          <h2 id="faq-title">What Google and buyers should be able to understand quickly.</h2>
+          <p>
+            TokenAuditor should be easy to summarize accurately: what it is, what
+            it audits today, and what it will not do.
+          </p>
+        </div>
+
+        <div class="faq-grid">
+          <article>
+            <h3>What is TokenAuditor.ai?</h3>
+            <p>
+              TokenAuditor.ai is an MCP-first evidence layer for AI
+              infrastructure. It audits gateway integrity, model-route claims,
+              fallback disclosure, and tool-call boundaries before production
+              trust sets in.
+            </p>
+          </article>
+          <article>
+            <h3>What does TokenAuditor MCP audit today?</h3>
+            <p>
+              Today the MCP focuses on route discovery, redacted trace review,
+              model identity comparison, degradation-window checks, policy
+              gating, and local evidence memos for AI gateways, routers, and
+              aggregators.
+            </p>
+          </article>
+          <article>
+            <h3>Does TokenAuditor collect prompts or secrets?</h3>
+            <p>
+              No. TokenAuditor is local-first and secret-blind by default. It
+              does not require API key values, does not upload raw prompts, and
+              does not run active probes without explicit approval.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="install-section" id="install" aria-labelledby="install-title">
+        <div class="section-heading">
+          <p class="eyebrow">Secondary entry</p>
+          <h2 id="install-title">Install the MCP locally once the thesis is clear.</h2>
+          <p>
+            TokenAuditor begins as a local stdio MCP server for route discovery,
+            redacted trace review, policy gating, and local evidence capture.
+          </p>
+        </div>
+
+        <div class="install-grid">
+          <article class="command-card">
+            <span>npm</span>
+            <h3>Run locally</h3>
+            <pre><code>npx -y tokenauditor</code></pre>
+            <p>Use this for direct local runs or MCP clients that start servers through a command.</p>
+          </article>
+          <article class="command-card">
+            <span>Codex</span>
+            <h3>Client setup</h3>
+            <pre><code>[mcp_servers.tokenauditor]
+command = "npx"
+args = ["-y", "tokenauditor"]</code></pre>
+            <p>Read the full setup guide for Codex, Claude Desktop, and Cursor.</p>
+          </article>
+          <article class="command-card">
+            <span>Boundary</span>
+            <h3>Local-first by default</h3>
+            <p>No default API key reading. No secret upload. No active probes unless the operator approves the probe plan.</p>
+            <a href="./mcp/docs/client-setup.md">Read client setup</a>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <p class="eyebrow">TokenAuditor.ai</p>
+        <h2>Evidence first, claims second.</h2>
+      </div>
+      <div class="footer-actions">
+        <a class="button secondary" href="./WHITEPAPER.md">Read the whitepaper</a>
+        <a class="button secondary" href="./aggregator-integrity.html">Read the playbook</a>
+        <a class="button primary" href="#install">Install the MCP</a>
+      </div>
+    </footer>
+  </body>
+</html>

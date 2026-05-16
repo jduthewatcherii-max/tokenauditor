@@ -1,0 +1,15 @@
+{
+  "name": "tokenauditor-ai",
+  "version": "0.1.7",
+  "description": "Local-first MCP auditor for AI router and gateway integrity.",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "dev": "python3 -m http.server 4173",
+    "start": "python3 -m http.server 4173",
+    "test:e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.59.1"
+  }
+}
