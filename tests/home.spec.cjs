@@ -43,7 +43,7 @@ test('aggregator integrity playbook renders as a public method page', async ({ p
   await expect(page.getByText('T0 metadata through T4 attestation')).toBeVisible();
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
     'href',
-    'https://www.tokenauditor.ai/aggregator-integrity.html'
+    'https://www.tokenauditor.ai/aggregator-integrity'
   );
   expect(errors).toEqual([]);
 });

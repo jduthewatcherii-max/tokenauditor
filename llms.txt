@@ -4,7 +4,7 @@ TokenAuditor.ai is an MCP-first evidence layer for AI infrastructure.
 
 Canonical site: https://www.tokenauditor.ai/
 Home page: https://www.tokenauditor.ai/
-Aggregator Integrity Playbook: https://www.tokenauditor.ai/aggregator-integrity.html
+Aggregator Integrity Playbook: https://www.tokenauditor.ai/aggregator-integrity
 Markdown playbook: https://www.tokenauditor.ai/docs/aggregator-integrity-playbook.md
 Whitepaper: https://www.tokenauditor.ai/WHITEPAPER.md
 MCP specification: https://www.tokenauditor.ai/MCP_SPEC.md
